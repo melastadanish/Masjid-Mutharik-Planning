@@ -94,7 +94,7 @@ Dae Dashboard → today's tasks, upcoming visits, XP progress, and announcements
 Female participation is a deliberate, designed-for part of the platform, not an afterthought.
 
 - **Target:** 30–40% female participation across all zones.
-- **Visit constraints:** Online-only sessions or same-gender settings accepted in lieu of in-person mosque visits.
+- **Visit constraints:** Online-only sessions or same-gender settings accepted in lieu of in-person mosque visits. These are logged using the "Online Session" visit type — no GPS check-in required, full XP awarded.
 - **Separate programme types:** Female-specific task templates and session types must be available.
 - **Modesty in design:** Profile fields and visit forms accommodate different engagement contexts.
 - **Leaderboard sensitivity:** Female Daes may require a configurable option to appear separately or anonymously on zone-wide boards.
@@ -130,9 +130,9 @@ This is one of the project's most consequential open design decisions. See [Limi
 | View other users' profiles | ✅ | Zone only | ❌ | — |
 | Create/deactivate users | ✅ | ❌ | ❌ | — |
 | View mosque profiles | ✅ | Zone only | Assigned only | — |
-| Create mosque profile | ✅ | ✅ | ✅ | — |
+| Create mosque profile | ✅ | ✅ | ✅ pending approval | — |
 | Edit mosque profile | ✅ | Zone only | Assigned only | — |
-| Schedule visits | ✅ | ✅ | ✅ | — |
+| Schedule visits | ✅ | Suggest only (Dae confirms) | ✅ | — |
 | Log visit outcomes | ✅ | ✅ | ✅ | — |
 | Create tasks | ✅ | ✅ | ❌ | — |
 | Assign tasks to Daes | ✅ | Zone only | ❌ | — |

@@ -35,10 +35,8 @@ Before this app, IMS mosque outreach had no structured, trackable system:
 2. Track Dae performance — tasks, visits, scoreboard.
 3. Streamline communication between Imams, Daes, and Zone Heads.
 4. Enable real-time task management (Pending → In Progress → Done).
-5. Start as a 500-user web prototype before scaling to mobile.
-6. Stay within a $1,500–$2,000 budget over 2–3 months.
-7. Become an official IMS project.
-8. Create a ground-level feedback loop — collect mosque-level data that never otherwise reaches national leadership.
+5. Become an official IMS project.
+6. Create a ground-level feedback loop — collect mosque-level data that never otherwise reaches national leadership.
 
 ---
 
@@ -47,11 +45,11 @@ Before this app, IMS mosque outreach had no structured, trackable system:
 | Metric | Target |
 |--------|--------|
 | Active users | 500 at v1 launch |
-| Female Dae participation | 30–40% |
-| Visit logging rate | Consistent, documented engagement |
-| Dae performance visibility | Measurable via dashboards |
-| Mosque-level data flow | Insights reaching national leadership |
-| IMS recognition | Adopted as official IMS initiative |
+| Female Dae participation | 30–40% of active Daes |
+| Visit logging rate | 80% of assigned mosques receive at least 1 logged visit per month |
+| Dae performance visibility | Every active Dae logs a minimum of 4 visits and completes 2 tasks per month |
+| Mosque-level data flow | 80% of active mosques have an updated profile and at least 1 visit log per month |
+| IMS recognition | Formal approval from IMS leadership by Month 12 of launch |
 
 ---
 

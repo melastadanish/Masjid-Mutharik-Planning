@@ -98,7 +98,11 @@ Suggested order for review sessions (one topic per session):
 
 | Date | Topic | Decision | Rationale |
 |------|-------|----------|-----------|
-| — | — | — | — |
+| 2026-05-27 | Core Goals | Removed goals 5 & 6 (budget, scale) — moved to Constraints | They are constraints, not outcomes |
+| 2026-05-27 | Success Metrics | Visit logging rate → "80% of assigned mosques receive at least 1 logged visit per month" | Measures mosque coverage, the real goal |
+| 2026-05-27 | Success Metrics | Dae performance visibility → "Every active Dae logs minimum 4 visits and 2 tasks per month" | Makes every Dae's footprint measurable |
+| 2026-05-27 | Success Metrics | Mosque-level data flow → "80% of active mosques have updated profile and 1 visit log per month" | Measurable without relying on leadership behaviour |
+| 2026-05-27 | Success Metrics | IMS recognition → "Formal approval from IMS leadership by Month 12 of launch" | Hard deadline for organizational adoption |
 
 ---
 
@@ -109,6 +113,13 @@ Suggested order for review sessions (one topic per session):
 | Date | File changed | What changed | Requested by |
 |------|-------------|-------------|-------------|
 | 2026-05-27 | All files | Initial PRD draft written | AW Danish |
+| 2026-05-27 | 01-Overview/overview.md | Removed goals 5 & 6 from Core Goals; sharpened all 4 vague success metrics | Session 1 review |
+| 2026-05-27 | 02-Users-and-Roles/users-and-roles.md | Dae mosque creation requires Zone Head approval before going live | Prevents fake mosque inflation |
+| 2026-05-27 | 02-Users-and-Roles/users-and-roles.md | "Online Session" added as a visit type — no GPS required, full XP awarded | Female Dae inclusion |
+| 2026-05-27 | 02-Users-and-Roles/users-and-roles.md | Zone Head visit scheduling changed to "suggest only" — Dae must confirm | Dae owns their own schedule |
+| 2026-05-27 | Login + Authentication | Phone number is primary login identifier; email is alternative | Rural Daes may not have professional email |
+| 2026-05-27 | Login + Authentication | After password reset, user is auto-logged in and routed to dashboard | Better UX; contradition between two specs resolved |
+| 2026-05-27 | Login + Authentication | First-time login forces mandatory password change before reaching dashboard | Standard security practice |
 
 ---
 

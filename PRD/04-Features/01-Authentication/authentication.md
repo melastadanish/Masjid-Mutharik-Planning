@@ -13,9 +13,10 @@ Secure, role-aware authentication that gets the right user to the right place wi
 ## Login
 
 ### Credentials
-- Username **or** email + password.
+- **Phone number** (primary) **or email** (alternative) + password.
+- Phone number is the primary identifier — more practical for rural Pakistan field workers who may not have professional email addresses.
 - Passwords stored as bcrypt hashes (minimum cost factor 12). Never stored plain-text.
-- Login is case-insensitive for username/email.
+- Login is case-insensitive for email; phone numbers are normalized (strip spaces, leading zeros, country code handling).
 
 ### Role detection
 - On successful authentication, the system reads the user's role from their profile.
@@ -63,7 +64,7 @@ Secure, role-aware authentication that gets the right user to the right place wi
 3. System sends a reset link email (if the email exists — intentionally ambiguous response to prevent email enumeration).
 4. Reset link is valid for **1 hour**. Single use.
 5. Link opens a reset-password page: new password + confirm password.
-6. On success: session created, user redirected to their dashboard.
+6. On success: session created automatically, user redirected to their dashboard. No need to log in again.
 
 ### Reset email content
 - Subject: "Reset your Masjid Mutharik password."
@@ -75,6 +76,16 @@ Secure, role-aware authentication that gets the right user to the right place wi
 - No maximum (up to 128 characters).
 - Must not be the same as the current password.
 - Common password list check (top 10,000 common passwords rejected).
+
+---
+
+## First-time login
+
+- Admin creates user accounts with a temporary password.
+- On first login, the user is intercepted before reaching their dashboard and shown a mandatory "Set your password" screen.
+- The user cannot skip or dismiss this screen.
+- On success, the session continues and the user is routed to their dashboard.
+- First-time login flag is stored on the user record and cleared once password is set.
 
 ---
 

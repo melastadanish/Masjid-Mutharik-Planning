@@ -23,7 +23,7 @@ The secure entry point to the app. Authenticates the user, detects their role, a
 
 | Field | Type | Validation |
 |-------|------|------------|
-| Username or email | Text input | Required. Trimmed. Case-insensitive. |
+| Phone number or email | Text input | Required. Trimmed. Case-insensitive. Phone is the primary identifier; email accepted as alternative. |
 | Password | Password input (masked) | Required. Min 8 characters. |
 | Remember me | Checkbox | Optional. Persists session for 30 days if checked. |
 
@@ -82,7 +82,13 @@ The secure entry point to the app. Authenticates the user, detects their role, a
 ### Step 3 — Reset link (email)
 - User receives email with a reset link valid for 1 hour.
 - Link opens a reset-password page: new password + confirm password fields.
-- On success: "Password updated. You can now log in." → redirects to login.
+- On success: session created automatically → user redirected to their dashboard. No need to log in again.
+
+### First-time login
+- When Admin creates a new account, a temporary password is set.
+- On first login with a temporary password, the user is shown a "Set your password" screen before reaching their dashboard.
+- They cannot proceed until a new password is set.
+- This screen cannot be skipped or dismissed.
 
 ### Error states in forgot password
 
